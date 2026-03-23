@@ -4,6 +4,8 @@ This project contains `ebay-dl.py`, a Python scraper that uses `argparse`, `requ
 
 ## Course Project
 
+This repository is based on the course project lecture for the eBay scraping assignment. In that assignment, the goal is to use `argparse`, `requests`, and `bs4` to download the first 10 pages of eBay search results, extract structured item data, and save the results as JSON.
+
 - Course project overview video: <https://www.youtube.com/watch?v=IzMv8ZnSk6c&list=PLSNWQVdrBwoYFB5ZjbfBZUYApuvNrZpGL&index=19&t=175s>
 
 ## Usage
